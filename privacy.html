@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Trend Cliport 개인정보처리방침</title>
+  <style>
+    :root {
+      --bg: #F8FAFC; --surface: #FFFFFF; --ink: #0F172A; --text: #334155; --muted: #64748B;
+      --line: #E2E8F0; --blue: #2563EB; --blue-bg: #EFF6FF;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #0B1120; --surface: #111827; --ink: #F1F5F9; --text: #CBD5E1; --muted: #94A3B8;
+        --line: #1F2937; --blue: #60A5FA; --blue-bg: #172554;
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0B1120; --surface: #111827; --ink: #F1F5F9; --text: #CBD5E1; --muted: #94A3B8;
+      --line: #1F2937; --blue: #60A5FA; --blue-bg: #172554;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.7; word-break: keep-all;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { color: var(--ink); font-size: 28px; margin: 0 0 6px; letter-spacing: -0.01em; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+    .summary {
+      background: var(--blue-bg); border: 1px solid var(--line); border-radius: 12px;
+      padding: 16px 20px; margin-bottom: 32px; color: var(--ink);
+    }
+    .summary p { margin: 4px 0; }
+    h2 { color: var(--ink); font-size: 19px; margin: 36px 0 10px; padding-top: 4px; }
+    p, li { font-size: 15.5px; }
+    ul { padding-left: 20px; }
+    .table-wrap { overflow-x: auto; margin: 8px 0 4px; }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); font-size: 14.5px; min-width: 520px; }
+    th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { color: var(--ink); background: var(--bg); font-weight: 700; }
+    .todo { color: #B45309; font-weight: 700; }
+    footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Trend Cliport 개인정보처리방침</h1>
+    <p class="meta">시행일: 2026년 11월 20일 · 적용 대상: 크롬 확장 프로그램 “Trend Cliport”(베타 포함)와 Trend Cliport 웹 대시보드</p>
+
+    <div class="summary">
+      <p><strong>요약</strong></p>
+      <p>· 사용자가 <strong>캡처 버튼을 누른 페이지</strong>의 제목·주소·본문 일부만 읽습니다. 방문 기록을 자동으로 수집하지 않습니다.</p>
+      <p>· 저장한 소재, 의견, 에이전트 대화 내역은 <strong>본인 계정에서만</strong> 볼 수 있습니다.</p>
+      <p>· 수집한 정보를 판매하거나 광고에 사용하지 않습니다.</p>
+    </div>
+
+    <h2>1. 수집하는 정보</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>항목</th><th>수집 시점</th><th>목적</th></tr></thead>
+        <tbody>
+          <tr><td>이메일 주소, 로그인 비밀번호</td><td>회원가입·로그인 시</td><td>본인 확인과 계정별 데이터 분리. 비밀번호는 인증 서비스(Supabase Auth)가 암호화해 보관하며 운영자는 볼 수 없습니다.</td></tr>
+          <tr><td>캡처한 페이지의 제목, 주소(URL), 본문 텍스트 일부(최대 4,000자)</td><td>사용자가 캡처 버튼을 누를 때만</td><td>요약, 핵심 포인트 정리, 브랜드 기준 적합도 판정, 키워드 추출</td></tr>
+          <tr><td>AI가 만든 요약·핵심 포인트·적합도·키워드</td><td>캡처 분석 직후</td><td>소재 아카이브 저장과 주간 키워드 집계</td></tr>
+          <tr><td>사용자가 입력한 브랜드·캠페인 기준, 내 의견</td><td>사용자가 입력할 때</td><td>적합도 판정과 기획 제안</td></tr>
+          <tr><td>에이전트 대화 내역(질문, 답변, 답변에 인용된 소재의 제목·출처·주소)</td><td>에이전트에게 질문하고 답변을 받을 때</td><td>지난 대화 다시 보기, 이전 맥락을 이어 질문하기</td></tr>
+          <tr><td>보고 이력(보고한 시각)</td><td>보고 양식 복사 시</td><td>보고 여부 표시, 중복 제안 방지</td></tr>
+          <tr><td>채택 기록(채택으로 표시한 시각, 채택 메모)</td><td>사용자가 소재를 채택으로 표시할 때</td><td>채택된 소재 모아 보기, 채택률 계산, 기획 제안 참고</td></tr>
+          <tr><td>보고 양식(텍스트 양식, 사용자가 올린 Word 양식 파일)</td><td>사용자가 양식을 저장하거나 올릴 때</td><td>보고서를 사용자가 정한 모양으로 만들기</td></tr>
+          <tr><td>AI 사용 기록(시각, 종류, 사용 토큰 수)</td><td>AI 기능 사용 시</td><td>무료 사용량 한도 계산, 서비스 비용 관리</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>비밀번호 입력란이 화면에 보이는 페이지(로그인·결제 화면 등)는 캡처하지 않습니다. 사용자가 캡처 버튼을 누르지 않은 페이지는 읽지 않습니다.</p>
+
+    <h2>2. 브라우저에만 저장되는 정보</h2>
+    <p>로그인 상태(로그인 토큰)와 마지막으로 입력한 브랜드·캠페인 기준은 사용자 브라우저의 확장 프로그램 저장소에만 보관됩니다. 웹 대시보드의 로그인 상태는 그 웹사이트의 브라우저 저장소에 보관됩니다. 로그아웃하거나 확장 프로그램을 삭제하면 함께 지워집니다.</p>
+
+    <p>웹 대시보드에서 만드는 보고서 파일(Word, PDF)은 사용자 브라우저 안에서 만들어지며 서버로 전송되지 않습니다.</p>
+
+    <h2>3. 외부 서비스 이용(처리 위탁)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>서비스</th><th>처리 내용</th></tr></thead>
+        <tbody>
+          <tr><td>Supabase</td><td>계정 인증, 소재·의견·보고 이력·대화 내역·AI 사용 기록 저장</td></tr>
+          <tr><td>Google Gemini API</td><td>캡처한 본문 요약·적합도 판정, 에이전트 제안 생성, 예시 보고서를 보고 양식으로 바꾸기. 캡처한 본문, 질문, 양식 변환을 위해 붙여넣은 예시 보고서가 이 서비스로 전송되며, Google의 Gemini API 이용약관에 따라 처리됩니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>위 목적 외에 제3자에게 정보를 제공하거나 판매하지 않으며, 광고·신용 평가 등 서비스와 관계없는 목적으로 사용하지 않습니다.</p>
+
+    <h2>4. 보관 기간과 삭제</h2>
+    <ul>
+      <li>소재는 사이드패널이나 웹 대시보드에서 직접 삭제할 수 있으며, 삭제 즉시 서버에서도 지워집니다.</li>
+      <li>에이전트 대화 내역은 웹 대시보드의 기획 대화 화면에서 대화별로, 보고 양식은 보고 양식 화면에서 삭제할 수 있습니다.</li>
+      <li>계정 삭제를 원하면 아래 문의처로 요청해 주세요. 계정과 함께 저장된 모든 소재·의견·사용 기록을 삭제합니다.</li>
+      <li>계정이 유지되는 동안 정보를 보관하며, 삭제 요청 시 지체 없이 파기합니다.</li>
+    </ul>
+
+    <h2>5. 이용자의 권리</h2>
+    <p>이용자는 언제든 본인 정보의 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다.</p>
+
+    <h2>6. 문의처</h2>
+    <p>운영자: <span class="todo">[이름 입력]</span><br />이메일: <span class="todo">[문의 이메일 입력]</span></p>
+
+    <h2>7. 변경 안내</h2>
+    <p>이 방침이 바뀌면 시행 7일 전부터 이 페이지에 공지합니다.</p>
+
+    <footer>Trend Cliport · 지식서비스창업론 프로젝트</footer>
+  </main>
+</body>
+</html>

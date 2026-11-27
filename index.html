@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- 이 사이트가 불러올 수 있는 곳을 제한 (스크립트는 자기 파일만, 통신은 Supabase만) -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; connect-src https://*.supabase.co; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Trend Cliport 대시보드</title>
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header" id="siteHeader" hidden>
+    <div class="header-inner">
+      <a class="brand" href="#overview" aria-label="Trend Cliport 대시보드 홈">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Trend Cliport</span>
+      </a>
+      <nav class="tabs" aria-label="대시보드 메뉴">
+        <a href="#overview" data-route="overview">요약</a>
+        <a href="#trends" data-route="trends">키워드 흐름</a>
+        <a href="#archive" data-route="archive">소재 아카이브</a>
+        <a href="#adopted" data-route="adopted">채택된 소재</a>
+        <a href="#chats" data-route="chats">기획 대화</a>
+        <a href="#templates" data-route="templates">보고 양식</a>
+      </nav>
+      <div class="account">
+        <span class="plan-badge" id="planBadge"></span>
+        <span class="account-email" id="accountEmail"></span>
+        <button class="text-button" id="logoutButton" type="button">로그아웃</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main" tabindex="-1">
+    <!-- 화면은 app.js가 그립니다 -->
+    <p class="loading-line">불러오는 중</p>
+  </main>
+
+  <footer class="site-footer">
+    <a href="privacy.html">개인정보처리방침</a>
+    <span>Trend Cliport 베타</span>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="template-engine.js"></script>
+  <script src="export.js"></script>
+  <script src="templates.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
